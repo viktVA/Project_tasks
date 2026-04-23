@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Менеджер задач</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>📑 Менеджер задач</h1>
+    </header>
+
+    <section class="panel">
+        <h2>Добавить задачу</h2>
+        <form id="add-form">
+            <input type="text" id="task-title" placeholder="Название задачи" required>
+            <select id="task-priority">
+                <option value="0">💚 Low</option>
+                <option value="1">💛 Medium</option>
+                <option value="2">❤️ High</option>
+            </select>
+            <label class="checkbox-label">
+                <input type="checkbox" id="task-completed">
+                Выполнена
+            </label>
+            <button type="submit">Добавить</button>
+        </form>
+    </section>
+
+    <section class="panel">
+        <h2>Управление</h2>
+        <div class="controls">
+            <button id="btn-show">Показать все</button>
+            <button id="btn-filter-desc">Приоритет ↓</button>
+            <button id="btn-filter-asc">Приоритет ↑</button>
+        </div>
+        <div class="find-row">
+            <input type="number" id="find-id" placeholder="ID задачи" min="1">
+            <button id="btn-find">Найти</button>
+            <button id="btn-del">Удалить</button>
+            <button id="btn-done">Отметить выполненной</button>
+        </div>
+    </section>
+
+    <div id="message" class="message hidden"></div>
+
+    <section id="task-list-section">
+        <h2>Список задач</h2>
+        <div id="task-list">
+            <p class="hint">Нажмите «Показать все» для загрузки задач</p>
+        </div>
+    </section>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
